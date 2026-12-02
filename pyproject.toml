@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ethicaldilkhush-code-context-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Code Context MCP server: structural indexing, hybrid semantic/keyword code search, relationship exploration and persistent codebase notes for AI coding assistants."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -60,9 +60,9 @@ dependencies = [
 dev = ["pytest>=8"]
 
 [project.urls]
-Homepage = "https://github.com/ethicaldilkhush/code_context_mcp"
-Repository = "https://github.com/ethicaldilkhush/code_context_mcp"
-Issues = "https://github.com/ethicaldilkhush/code_context_mcp/issues"
+Homepage = "https://github.com/ethical-dilkhush/code_context_mcp"
+Repository = "https://github.com/ethical-dilkhush/code_context_mcp"
+Issues = "https://github.com/ethical-dilkhush/code_context_mcp/issues"
 
 [project.scripts]
 code-context = "code_context_mcp.cli:main"

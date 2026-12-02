@@ -5,4 +5,4 @@ embeddings and notes in SQLite, and exposes hybrid code search plus
 relationship exploration to AI coding assistants over MCP.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
