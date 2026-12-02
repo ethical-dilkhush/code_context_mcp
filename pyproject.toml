@@ -1,0 +1,76 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ethicaldilkhush-code-context-mcp"
+version = "0.1.0"
+description = "A Code Context MCP server: structural indexing, hybrid semantic/keyword code search, relationship exploration and persistent codebase notes for AI coding assistants."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "ethicaldilkhush" },
+]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "code-search",
+    "embeddings",
+    "semantic-search",
+    "ai",
+    "coding-assistant",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = [
+    "mcp>=2.0,<3",
+    "numpy>=1.26",
+    "fastembed>=0.5",
+    "watchfiles>=0.21",
+    "pathspec>=0.12",
+    "tree-sitter>=0.23",
+    "tree-sitter-python>=0.23",
+    "tree-sitter-javascript>=0.23",
+    "tree-sitter-typescript>=0.23",
+    "tree-sitter-go>=0.23",
+    "tree-sitter-rust>=0.23",
+    "tree-sitter-java>=0.23",
+    "tree-sitter-c>=0.23",
+    "tree-sitter-cpp>=0.23",
+    "tree-sitter-c-sharp>=0.23",
+    "tree-sitter-ruby>=0.23",
+    "tree-sitter-php>=0.23",
+    "tree-sitter-swift>=0.7",
+    "tree-sitter-kotlin>=1.0",
+    "tree-sitter-bash>=0.23",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/ethicaldilkhush/code_context_mcp"
+Repository = "https://github.com/ethicaldilkhush/code_context_mcp"
+Issues = "https://github.com/ethicaldilkhush/code_context_mcp/issues"
+
+[project.scripts]
+code-context = "code_context_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/code_context_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+asyncio_default_fixture_loop_scope = "function"
